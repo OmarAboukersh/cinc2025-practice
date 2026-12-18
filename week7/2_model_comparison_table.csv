@@ -1,0 +1,11 @@
+Model,Input,AUROC,Sensitivity,Specificity,F1,Challenge,Best epoch,Train min,Data,Note
+"Logistic Regression (Week 6, CV)",features,0.6928,0.6455,,,,,,SaMi-Trop + PTB-XL,Hand-made features. Can also use hospital differences.
+"Random Forest (Week 6, CV)",features,0.7859,0.8732,,,,,,SaMi-Trop + PTB-XL,Hand-made features. Can also use hospital differences.
+"XGBoost (Week 6, CV)",features,0.7649,0.8648,,,,,,SaMi-Trop + PTB-XL,Hand-made features. Can also use hospital differences.
+XGBoost tuned (Week 6),features,0.81,,,,,,,SaMi-Trop + PTB-XL,Hand-made features. Can also use hospital differences.
+"1D CNN A: Lead II, minimal","raw ECG, 5 s",0.9834,0.8882,0.9646,0.9196,0.1087,58.0,4.4156,SaMi-Trop + PTB-XL,Hospital shortcut: the CNN mostly detects which hospital recorded the ECG (see notebook 3).
+"1D CNN B: Lead II, BN + dropout","raw ECG, 5 s",0.9971,0.9783,0.9722,0.9722,0.1087,21.0,3.0263,SaMi-Trop + PTB-XL,Hospital shortcut: the CNN mostly detects which hospital recorded the ECG (see notebook 3).
+"1D CNN C: 12 leads, minimal","raw ECG, 5 s",0.9766,0.9224,0.9342,0.9209,0.1087,53.0,5.6295,SaMi-Trop + PTB-XL,Hospital shortcut: the CNN mostly detects which hospital recorded the ECG (see notebook 3).
+"1D CNN D: 12 leads, BN + dropout","raw ECG, 5 s",0.9939,0.9689,0.9392,0.9483,0.1087,60.0,7.3608,SaMi-Trop + PTB-XL,Hospital shortcut: the CNN mostly detects which hospital recorded the ECG (see notebook 3).
+"1D CNN: Lead II, BN + dropout","raw ECG, 5 s",0.8207,0.7129,0.7691,0.5945,0.376,,,CODE-15% (one source),Honest result: both classes come from one source, so no hospital shortcut (see notebook 4). A small recording effect can remain. Challenge score is at 2% prevalence.
+"1D CNN: 12 leads, BN + dropout","raw ECG, 5 s",0.8014,0.6329,0.797,0.5663,0.3701,,,CODE-15% (one source),Honest result: both classes come from one source, so no hospital shortcut (see notebook 4). A small recording effect can remain. Challenge score is at 2% prevalence.
