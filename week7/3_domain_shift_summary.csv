@@ -1,0 +1,7 @@
+,Result
+"Fingerprint features, best model, test AUROC",0.9999685509867128
+"Noise-only CNN (45-150 Hz), test AUROC",1.0
+"Run B, original, test AUROC",0.9970516550043242
+"Run B, QRS masked, test AUROC",0.6771601541001652
+"Run B, between-beats masked, test AUROC",0.8702806824435884
+Saliency share in QRS (time share),20% (12%)
