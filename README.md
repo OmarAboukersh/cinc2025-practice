@@ -34,6 +34,7 @@ Full results, with the method and the limits: [`week7/README.md`](week7/README.m
 | 4 | [`week5_ml_baselines.ipynb`](week5_ml_baselines.ipynb), [`week5_xgboost&lightgbm_experiment.ipynb`](week5_xgboost%26lightgbm_experiment.ipynb) | First models, then XGBoost and LightGBM |
 | 5 | [`week6_cv_xgboost.ipynb`](week6_cv_xgboost.ipynb) | Cross-validation: logistic regression 0.69, random forest 0.79, XGBoost 0.76 AUROC |
 | 6 | [`week7/`](week7/) | 1D CNNs, the shortcut tests, and the honest test on CODE-15% |
+| 7 | [`week8/week8_resnet.ipynb`](week8/week8_resnet.ipynb) | A 1D ResNet, then soft labels for the self-reported CODE-15% labels: about 0.80 AUROC, no clear gain over the CNN |
 
 The models in steps 4 and 5 and the first CNNs use SaMi-Trop + PTB-XL, so the same warning applies to their scores.
 
@@ -45,12 +46,12 @@ Python, PyTorch, scikit-learn, XGBoost, LightGBM, NeuroKit2, WFDB, SciPy, NumPy,
 
 1. Open a notebook in Google Colab or Jupyter.
 2. Download the data. The ECG recordings are not in this repository: [CODE-15%](https://zenodo.org/records/4916206), [SaMi-Trop](https://zenodo.org/records/4905618), [PTB-XL](https://physionet.org/content/ptb-xl/).
-3. Change the data paths. The notebooks for weeks 2 to 6 read local folders (`samitrop_wfdb/`, `ptbxl_wfdb/`). The week 7 notebooks read my own Google Drive folders.
+3. Change the data paths. The notebooks for weeks 2 to 6 read local folders (`samitrop_wfdb/`, `ptbxl_wfdb/`). The week 7 and week 8 notebooks read my own Google Drive folders.
 
 [`PHYSIONET_README.md`](PHYSIONET_README.md) explains how to convert the datasets.
 
 ## Credit
 
-The scripts in the main folder (`team_code.py`, `helper_code.py`, `train_model.py`, `run_model.py`, `evaluate_model.py`, `prepare_*.py`) are the official [PhysioNet Challenge 2025 example](https://github.com/physionetchallenges/python-example-2025), under its BSD 2-Clause license ([`LICENSE`](LICENSE)). My work is in the `week*` notebooks and the `week7/` folder.
+The scripts in the main folder (`team_code.py`, `helper_code.py`, `train_model.py`, `run_model.py`, `evaluate_model.py`, `prepare_*.py`) are the official [PhysioNet Challenge 2025 example](https://github.com/physionetchallenges/python-example-2025), under its BSD 2-Clause license ([`LICENSE`](LICENSE)). My work is in the `week*` notebooks and the `week7/` and `week8/` folders.
 
 This is a study project, not a medical tool.
